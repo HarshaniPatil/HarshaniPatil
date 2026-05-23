@@ -23,7 +23,8 @@
 ---
 
 📌 Projects
- 🌾 Smart Irrigation & Fertilization System
+ 🌾 Smart Irrigation & Fertilization System,
+ 
  🏫 CampusWhisper
 
 
