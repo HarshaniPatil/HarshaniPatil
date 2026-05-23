@@ -1,16 +1,39 @@
-## Hi there 👋
+ Hi 👋, I'm Harshani Patil
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=Aspiring+Java+Full+Stack+Developer;Web+Development+Learner;Hackathon+Enthusiast)](https://git.io/typing-svg)
+ Aspiring Java Full Stack Developer | Engineering Student
 
-<!--
-**HarshaniPatil/HarshaniPatil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ 🚀 About Me
 
-Here are some ideas to get you started:
+🌱 I’m currently learning Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Building real-world projects and improving my development skills
+
+🏆 Hackathon Enthusiast
+
+🚀 Passionate about creating impactful applications
+
+---
+ 🛠️ Languages and Tools
+
+[![My Skills](https://skillicons.dev/icons?i=java,html,css,js,flutter,git,github,vscode)](https://skillicons.dev)
+
+---
+
+📌 Projects
+ 🌾 Smart Irrigation & Fertilization System
+ 🏫 CampusWhisper
+
+
+## 📫 Connect with Me
+
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/harshani-patil)
+
+[![Instagram](https://skillicons.dev/icons?i=instagram)]((https://www.instagram.com/harshanipatil119))
+
+---
+
+## 📊 GitHub Stats
+
+![Harshani's GitHub stats](https://github-readme-stats.vercel.app/api?username=HarshaniPatil&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HarshaniPatil&layout=compact&theme=tokyonight)
