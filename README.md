@@ -1,6 +1,9 @@
- Hi 👋, I'm Harshani Patil
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=Aspiring+Java+Full+Stack+Developer;Web+Development+Learner;Hackathon+Enthusiast)](https://git.io/typing-svg)
- Aspiring Java Full Stack Developer | Engineering Student
+<h1 align="center">Hi 👋, I'm Harshani Patil</h1>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=Aspiring+Java+Full+Stack+Developer;Engineering+Student;Hackathon+Enthusiast;Web+Development+Learner">
+</p>
+
 
  🚀 About Me
 
