@@ -1,43 +1,77 @@
-<h1 align="center">Hi 👋, I'm Harshani Patil</h1>
+# Hi 👋, I'm Harshani Patil
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=Aspiring+Java+Full+Stack+Developer;Engineering+Student;Hackathon+Enthusiast;Web+Development+Learner">
-</p>
+### 💻 Java Full Stack Developer | Engineering Student | Project Builder
 
+I'm a third-year Computer Engineering student passionate about building practical applications and improving my software development skills.
 
- 🚀 About Me
-
-🌱 I’m currently learning Web Development
-
-💻 Building real-world projects and improving my development skills
-
-🏆 Hackathon Enthusiast
-
-🚀 Passionate about creating impactful applications
-
----
- 🛠️ Languages and Tools
-
-[![My Skills](https://skillicons.dev/icons?i=java,html,css,js,flutter,git,github,vscode)](https://skillicons.dev)
+- 🚀 Currently focusing on **Java Full Stack Development**
+- ☕ Learning and building with **Java, Spring Boot, REST APIs, and MySQL**
+- 🏦 Developing **Finova — a Smart Digital Banking Platform**
+- 🌱 Exploring backend development, database management, and full-stack application design
+- 🤝 Interested in collaborating on real-world projects and innovative ideas
 
 ---
 
-📌 Projects
- 🌾 Smart Irrigation & Fertilization System,
- 
- 🏫 CampusWhisper
+### 🛠️ Languages and Technologies
 
+**Backend Development**
+- Java
+- Spring Boot
+- REST APIs
+- JDBC / SQL fundamentals
 
-## 📫 Connect with Me
+**Frontend Development**
+- HTML
+- CSS
+- JavaScript
+- React.js
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/harshani-patil)
-
-[![Instagram](https://skillicons.dev/icons?i=instagram)]((https://www.instagram.com/harshanipatil119))
+**Database & Tools**
+- MySQL
+- Git & GitHub
+- IntelliJ IDEA
+- Visual Studio Code
 
 ---
 
-## 📊 GitHub Stats
+### 🏦 Featured Project
 
-![Harshani's GitHub stats](https://github-readme-stats.vercel.app/api?username=HarshaniPatil&show_icons=true&theme=tokyonight)
+#### Finova — Smart Digital Banking Platform
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HarshaniPatil&layout=compact&theme=tokyonight)
+A Java full-stack banking application designed to provide essential digital banking functionalities through a modern user interface.
+
+**Key Features**
+- User registration and login
+- Account creation and balance management
+- Money transfers between accounts
+- Transaction history and receipts
+- Dashboard with account information and spending insights
+- Profile management
+- Admin dashboard for user management
+
+**Tech Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, MySQL, React.js, Vite, HTML, CSS, JavaScript
+
+🔗 **Project Repository:** [Finova on GitHub](https://github.com/HarshaniPatil/Finova)
+
+---
+
+### 🚀 Other Projects
+
+- **CampusWhisper** — A campus-focused communication project.
+- **Smart Irrigation & Fertilization System** — A project focused on smarter irrigation and fertilization.
+
+Explore my repositories to see more of my work!
+
+---
+
+### 📊 GitHub
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-HarshaniPatil-181717?style=for-the-badge&logo=github)](https://github.com/HarshaniPatil)
+
+---
+
+### 💫 A Little About Me
+
+I believe in learning by building. Every project helps me understand concepts better, solve problems, and grow as a developer.
+
+**Learning, building, and improving — one project at a time!** 🌱
