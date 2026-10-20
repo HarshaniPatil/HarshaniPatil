@@ -2,7 +2,7 @@
 
 ### 💻 Java Full Stack Developer | Engineering Student | Project Builder
 
-I'm a third-year Computer Engineering student passionate about building practical applications and improving my software development skills.
+I'm a Final Year Computer Engineering student passionate about building practical applications and improving my software development skills.
 
 - 🚀 Currently focusing on **Java Full Stack Development**
 - ☕ Learning and building with **Java, Spring Boot, REST APIs, and MySQL**
@@ -31,6 +31,7 @@ I'm a third-year Computer Engineering student passionate about building practica
 - Git & GitHub
 - IntelliJ IDEA
 - Visual Studio Code
+- Eclipse,STS
 
 ---
 
